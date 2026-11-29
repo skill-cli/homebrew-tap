@@ -1,8 +1,8 @@
 class SkillCli < Formula
   desc "Install and update agent skills, resolved to exact versions"
   homepage "https://github.com/skill-cli/cli"
-  url "https://github.com/skill-cli/cli/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "889d6e433256ab87458dcc13c6f7076b60fe07c6b25c4aa2f147ff86a515e7c9"
+  url "https://github.com/skill-cli/cli/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "d0e4d34e18bfd01ca6ba0120807be2b15131334b66c6a352bb8de42f210e97cc"
   license "MIT"
   head "https://github.com/skill-cli/cli.git", branch: "master"
 
