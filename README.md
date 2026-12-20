@@ -126,7 +126,6 @@ Render to `.github/assets/social-preview/social-preview.png` and check
 link-preview sizes, then commit it. Keep temporary toolchain and standard inputs
 in an ignored build directory and remove them when finished.
 
-[toolchain]: https://github.com/showxu/skills/blob/master/skills/github-readme-design/references/renderers.md
 
 ## Contributing
 
