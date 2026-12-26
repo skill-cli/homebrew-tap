@@ -1,7 +1,7 @@
 # Contributing
 
-Follow the shared [organization guide](https://github.com/agents-tools/.github/blob/master/CONTRIBUTING.md)
-and [maintenance change flow](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md#change-flow)
+Follow the shared [organization guide](https://github.com/kagome-sh/.github/blob/master/CONTRIBUTING.md)
+and [maintenance change flow](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md#change-flow)
 for preparing, signing, reviewing and merging changes.
 
 Use the [README's formula maintenance loop](README.md#formula-maintenance)
@@ -16,7 +16,7 @@ organization-standard revisions.
 
 Include the commands and results with the change. The required CI contexts
 are `policy / policy` and `homebrew / homebrew`; see
-[family maintenance](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md#activation-and-required-checks)
+[family maintenance](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md#activation-and-required-checks)
 for their declaration and activation procedure. Policy checks pull request
 title edits separately from Homebrew validation. The latter runs style and
 strict audit for all formulae, then source installation and tests for formulae

@@ -73,7 +73,7 @@ Set the stable archive URL to that release and compute SHA-256 from the exact
 downloaded archive bytes. Keep HEAD pointed at the development branch. Record
 the selected release, archive digest, formula changes and validation in the
 pull request. This tap has no independent versions or release tags; the
-[family versioning standard](https://github.com/agents-tools/.github/blob/master/VERSIONING.md)
+[family versioning standard](https://github.com/kagome-sh/.github/blob/master/VERSIONING.md)
 owns release order.
 
 From the task worktree on macOS, expose the current files through an unused
@@ -106,13 +106,13 @@ style and strict audit for every `Formula/*.rb`; a pull request changing a
 formula also builds it from source and runs its tests. Homebrew CI can be run
 manually. Source policy runs separately, including on pull request title edits.
 The required contexts are `policy / policy` and `homebrew / homebrew`, as declared in
-[family maintenance](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md#activation-and-required-checks).
+[family maintenance](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md#activation-and-required-checks).
 
 ## Social preview
 
 Render and check the committed
 [social preview](.github/assets/social-preview/social-preview.png) locally with
-the [github-readme-design toolchain][toolchain]. Follow its local regeneration
+the organization presentation toolchain. Follow its local regeneration
 and social-preview render/check instructions using reviewed toolchain and
 `skill-cli/.github` revisions. Supply these inputs from the organization standard:
 
@@ -129,8 +129,8 @@ in an ignored build directory and remove them when finished.
 
 ## Contributing
 
-Read the shared [organization guide](https://github.com/agents-tools/.github/blob/master/CONTRIBUTING.md)
-and [maintenance change flow](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md#change-flow).
+Read the shared [organization guide](https://github.com/kagome-sh/.github/blob/master/CONTRIBUTING.md)
+and [maintenance change flow](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md#change-flow).
 [CONTRIBUTING.md](CONTRIBUTING.md) covers the tap's development loop.
 
 ## License

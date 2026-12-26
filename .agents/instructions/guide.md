@@ -4,7 +4,7 @@ description: Tie skill formula updates to published releases and validate formul
 # Agent guide
 
 Read [README.md](README.md) and [CONTRIBUTING.md](CONTRIBUTING.md) first. Follow
-the shared [maintenance change flow](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md#change-flow).
+the shared [maintenance change flow](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md#change-flow).
 
 - Use the README's local tap loop for formula validation; a local tap still
   downloads the public upstream source.
@@ -19,6 +19,6 @@ the shared [maintenance change flow](https://github.com/agents-tools/.github/blo
   Formula updates follow the
   [skill release checklist](https://github.com/skill-cli/cli/blob/master/Documentation/Reference/Release.md).
 - Render and check the committed social preview locally with the
-  github-readme-design toolchain against `skill-cli/.github`'s DESIGN, fonts
+  organization presentation toolchain against `skill-cli/.github`'s DESIGN, fonts
   and catalog. Follow the README's input mapping and linked renderer commands;
   review and commit the resulting image.
